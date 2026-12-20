@@ -1,9 +1,12 @@
 ---
-title: "Inactivity tax"
-description: "Accounts left unused for many years are charged, so that their coins eventually return to use. Score: 18 out of 25."
+description: >-
+  Accounts left unused for many years are charged, so that their coins
+  eventually return to use. Score: 18 out of 25.
 ---
 
-<img src="/images/income-reusing-inactive-assets.png" alt="income reusing inactive assets" width="225" style={{ display: "block", height: "auto", maxWidth: "100%", width: "225px", marginInlineStart: "0", marginInlineEnd: "auto" }} />
+# Inactivity tax
+
+![](../../../assets/images/income-reusing-inactive-assets.png)
 
 An inactivity tax charges accounts that have been inactive for a long time, and the coins collected become income for the treasury. People lose access to accounts when they forget passwords, or when they die without arranging for their family to claim their assets. Lost coins can never be used again, which shrinks the usable supply and makes the network deflationary over time. Reusing them makes sure the whole coin supply is eventually available to the network.
 

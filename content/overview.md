@@ -1,6 +1,6 @@
 # Overview
 
-<figure><img src=".gitbook/assets/income-header.png" alt=""><figcaption></figcaption></figure>
+![](../assets/images/income-header.png)
 
 A Web3 network needs a continuing source of income to pay for its maintenance and improvement. Without one, the work that keeps a network secure and competitive depends on volunteers, donations or the goodwill of its founding entities.
 

@@ -1,7 +1,10 @@
 ---
-title: "Designing transaction fees"
-description: "How to set transaction fees when a network coin tax pays for running the network."
+description: >-
+  How to set transaction fees when a network coin tax pays for running the
+  network.
 ---
+
+# Designing transaction fees
 
 Every transaction submitted to a Web3 network uses resources to process, verify and store information. Transaction fees usually help pay the node operators who provide those resources. They also discourage transaction spam and help manage demand when capacity is limited. If a network funds its operations through a network coin tax, the purpose of transaction fees changes: rather than raising income, they should mainly protect the network while keeping productive use as affordable as possible.
 
