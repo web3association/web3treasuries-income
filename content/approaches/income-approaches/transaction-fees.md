@@ -1,9 +1,12 @@
 ---
-title: "Transaction fees"
-description: "A share of the fees paid on transactions goes to the treasury. Score: 15 out of 25."
+description: >-
+  A share of the fees paid on transactions goes to the treasury. Score: 15 out
+  of 25.
 ---
 
-<img src="/images/income-network-fees.png" alt="income network fees" width="225" style={{ display: "block", height: "auto", maxWidth: "100%", width: "225px", marginInlineStart: "0", marginInlineEnd: "auto" }} />
+# Transaction fees
+
+![](../../../assets/images/income-network-fees.png)
 
 Fees are charged when transactions are submitted to a network. They usually pay node operators, but some or all of them could also go to the treasury as income. In principle this creates a circular economy in which use of the network pays for the work the treasury funds.
 
@@ -12,7 +15,7 @@ Transaction fees can fund the treasury in two ways:
 * **An added charge.** An extra amount is added to every transaction and sent to the treasury, for example raising fees by 20%. This gives steadier income, but keeps fees higher than they need to be. That discourages use and invites a rival network to offer the same service more cheaply.
 * **A surplus over node costs.** Fees are kept as low as possible, and anything collected beyond what node operators need is passed to the treasury. This causes few lost transactions, but the income is smaller and less predictable.
 
-People tend to move to the cheapest network over time, so the scores below assume the second way. An added charge may make more sense while a network is growing, when raising treasury income matters more than keeping fees at a minimum. [Designing transaction fees](/approaches/transaction-fee-approaches) looks at how fees should be set when a network coin tax funds the treasury instead.
+People tend to move to the cheapest network over time, so the scores below assume the second way. An added charge may make more sense while a network is growing, when raising treasury income matters more than keeping fees at a minimum. [Designing transaction fees](../transaction-fee-approaches.md) looks at how fees should be set when a network coin tax funds the treasury instead.
 
 ## Scores
 

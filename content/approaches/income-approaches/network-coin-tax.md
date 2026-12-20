@@ -1,13 +1,16 @@
 ---
-title: "Network coin tax"
-description: "Every account and contract pays a small, regular charge on the coins it holds. Score: 22 out of 25."
+description: >-
+  Every account and contract pays a small, regular charge on the coins it holds.
+  Score: 22 out of 25.
 ---
 
-<img src="/images/income-asset-holding-tax.png" alt="income asset holding tax" width="225" style={{ display: "block", height: "auto", maxWidth: "100%", width: "225px", marginInlineStart: "0", marginInlineEnd: "auto" }} />
+# Network coin tax
+
+![](../../../assets/images/income-asset-holding-tax.png)
 
 A network coin tax is a regular charge on every account and contract in the network, based on how many coins each one holds. The proceeds go to the treasury as income. It can create a predictable circular economy, with ongoing income to support the treasury's funding responsibilities.
 
-[Money](https://money.economy2.org) calls this a holding charge, or demurrage, and sets out a [recommended implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation). [Designing a network coin tax](/approaches/network-coin-tax-approaches) covers the main design choices.
+[Money](https://money.economy2.org) calls this a holding charge, or demurrage, and sets out a [recommended implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation). [Designing a network coin tax](../network-coin-tax-approaches.md) covers the main design choices.
 
 ## Scores
 

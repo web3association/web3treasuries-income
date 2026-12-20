@@ -1,23 +1,24 @@
 ---
-title: "Income approaches compared"
-description: "How the five income approaches score, and why combining them works best."
+description: How the five income approaches score, and why combining them works best.
 ---
+
+# Income approaches compared
 
 A Web3 network's treasury needs income to pay for maintaining and improving the network. A new network has to work out how to fund its first infrastructure, protocols and applications. It also needs a source of income that will last, so that improvements can continue over the long term.
 
 ## The five approaches
 
-* [**Donations**](/approaches/income-approaches/donations)**.** Community members voluntarily give their own assets to fund initiatives.
-* [**Genesis allocation**](/approaches/income-approaches/genesis-allocation)**.** Part of the coin supply is set aside for the treasury before the network launches.
-* [**Transaction fees**](/approaches/income-approaches/transaction-fees)**.** A share of the fees paid on transactions goes to the treasury.
-* [**Network coin tax**](/approaches/income-approaches/network-coin-tax)**.** Every account and contract pays a small, regular charge on the coins it holds.
-* [**Inactivity tax**](/approaches/income-approaches/reusing-inactive-assets)**.** Accounts left unused for a long time are charged, so that their coins eventually return to use.
+* [**Donations**](donations.md)**.** Community members voluntarily give their own assets to fund initiatives.
+* [**Genesis allocation**](genesis-allocation.md)**.** Part of the coin supply is set aside for the treasury before the network launches.
+* [**Transaction fees**](transaction-fees.md)**.** A share of the fees paid on transactions goes to the treasury.
+* [**Network coin tax**](network-coin-tax.md)**.** Every account and contract pays a small, regular charge on the coins it holds.
+* [**Inactivity tax**](reusing-inactive-assets.md)**.** Accounts left unused for a long time are charged, so that their coins eventually return to use.
 
 ## Scores
 
-Each approach is scored out of 5 on five factors, all treated as very important, giving a maximum total of 25. [How the approaches are scored](/approaches/income-approaches/income-factors-for-consideration) explains each factor. For the two income factors, a high score means more income. For the other three, a high score means less complexity, less risk or fewer lost transactions.
+Each approach is scored out of 5 on five factors, all treated as very important, giving a maximum total of 25. [How the approaches are scored](income-factors-for-consideration.md) explains each factor. For the two income factors, a high score means more income. For the other three, a high score means less complexity, less risk or fewer lost transactions.
 
-<img src="/images/income-approaches-1.png" alt="income approaches 1" style={{ display: "block", height: "auto", maxWidth: "100%", marginInlineStart: "auto", marginInlineEnd: "auto" }} />
+![](../../../assets/images/income-approaches%20%281%29.png)
 
 | Approach           | Short-term income | Long-term income | Incentive complexity | Malicious actor risk | Transaction deadweight loss | Total |
 | ------------------ | ----------------- | ---------------- | -------------------- | -------------------- | --------------------------- | ----- |

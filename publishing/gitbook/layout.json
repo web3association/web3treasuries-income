@@ -1,0 +1,28 @@
+{
+  "fragments": {
+    "Income approaches": "approaches",
+    "🔗 Related topics": "links"
+  },
+  "images": {
+    "income-asset-holding-tax.png": {
+      "width": 225,
+      "left": true
+    },
+    "income-donations.png": {
+      "width": 225,
+      "left": true
+    },
+    "income-reusing-inactive-assets.png": {
+      "width": 225,
+      "left": true
+    },
+    "income-genesis.png": {
+      "width": 225,
+      "left": true
+    },
+    "income-network-fees.png": {
+      "width": 225,
+      "left": true
+    }
+  }
+}
